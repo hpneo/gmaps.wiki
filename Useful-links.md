@@ -1,0 +1,3 @@
+* [Google Maps API v3: Developing for Mobile Devices](http://blogs.missouristate.edu/web/2010/05/12/google-maps-api-v3-developing-for-mobile-devices/)
+* [Loading a Maps API site in a Native Android Application](https://developers.google.com/maps/articles/android_v3)
+* [Google Maps API V3: Developing Native iPhone Applications](https://developers.google.com/maps/articles/tutorial-iphone)
