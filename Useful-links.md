@@ -3,3 +3,5 @@
 * [Google Maps API V3: Developing Native iPhone Applications](https://developers.google.com/maps/articles/tutorial-iphone)
 * [Google Maps Javascript API V3 Reference](https://developers.google.com/maps/documentation/javascript/reference)
 * [Static Maps API V2 Developer Guide](https://developers.google.com/maps/documentation/staticmaps/)
+
+* [gmaps.js Console](http://jsfiddle.net/HPNeo/xUUxn/embedded/)
