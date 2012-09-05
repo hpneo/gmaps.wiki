@@ -1,1 +1,0 @@
-* [Error styling when using Twitter Bootstrap](https://github.com/HPNeo/gmaps/issues/44)
