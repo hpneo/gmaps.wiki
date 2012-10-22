@@ -2,3 +2,4 @@
 * [Using gif image as marker](https://github.com/HPNeo/gmaps/issues/105)
 * [Fluid map width](https://github.com/HPNeo/gmaps/issues/121)
 * [Using Places library in addLayer](https://github.com/HPNeo/gmaps/issues/127)
+* [Using Stamen Maps](https://github.com/HPNeo/gmaps/issues/124#issuecomment-9415073)
