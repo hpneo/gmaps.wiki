@@ -4,3 +4,4 @@
 * [Using Places library in addLayer](https://github.com/HPNeo/gmaps/issues/127)
 * [Using Stamen Maps](https://github.com/HPNeo/gmaps/issues/124#issuecomment-9415073)
 * [Fix black border in overlay arrow on Firefox](https://github.com/HPNeo/gmaps/issues/146)
+* [Using the new Google Maps map style](https://github.com/HPNeo/gmaps/issues/206)
