@@ -25,7 +25,8 @@ If the new feature has a functionality different from strictly work with maps (l
 * Function names in camel case.
 * Two space for indentation.
 * Use strict mode syntax.
-* Don’t use prototype object to extend gmaps.js (except with extensions).
+* Use prototype object to extend gmaps.js
+* Respect the files distribution
 * Use apply for calling functions.
 
 _**Thanks for contributing with gmaps.js**_
