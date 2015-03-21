@@ -6,3 +6,4 @@
 * [Fix black border in overlay arrow on Firefox](https://github.com/HPNeo/gmaps/issues/146)
 * [Using the new Google Maps map style](https://github.com/HPNeo/gmaps/issues/206)
 * [Add some map styles with GMaps_styles.js](https://github.com/KilukruMedia/gmaps_styles)
+* [Add a WMS layer in GMaps](https://github.com/hpneo/gmaps/issues/393)
