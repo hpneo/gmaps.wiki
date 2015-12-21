@@ -5,3 +5,4 @@
 * [Static Maps API V2 Developer Guide](https://developers.google.com/maps/documentation/staticmaps/)
 
 * [gmaps.js Console](http://jsfiddle.net/HPNeo/xUUxn/embedded/)
+* [Amazing SitePoint tutorial with examples](http://www.sitepoint.com/google-maps-made-easy-with-gmaps-js/)
