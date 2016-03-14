@@ -9,3 +9,4 @@
 * [Add some map styles with GMaps_styles.js](https://github.com/KilukruMedia/gmaps_styles)
 * [Add a WMS layer in GMaps](https://github.com/hpneo/gmaps/issues/393)
 * [Fix mouseover bug on markers in Firefox](https://github.com/hpneo/gmaps/issues/429#issuecomment-119522034)
+* [Add markers with color](https://github.com/hpneo/gmaps/issues/103#issuecomment-13676483)
