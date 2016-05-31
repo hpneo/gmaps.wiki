@@ -11,3 +11,4 @@
 * [Fix mouseover bug on markers in Firefox](https://github.com/hpneo/gmaps/issues/429#issuecomment-119522034)
 * [Add markers with color](https://github.com/hpneo/gmaps/issues/103#issuecomment-13676483)
 * [Using Browserify to include gmaps.js](https://github.com/hpneo/gmaps/issues/482)
+* [Resize map after user resizes window](https://github.com/hpneo/gmaps/issues/358#issuecomment-140825947)
