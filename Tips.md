@@ -12,3 +12,4 @@
 * [Add markers with color](https://github.com/hpneo/gmaps/issues/103#issuecomment-13676483)
 * [Using Browserify to include gmaps.js](https://github.com/hpneo/gmaps/issues/482)
 * [Resize map after user resizes window](https://github.com/hpneo/gmaps/issues/358#issuecomment-140825947)
+* [Map doesn't load when using HTML5 doctype](https://github.com/HPNeo/gmaps/issues/305)
